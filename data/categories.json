@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "updatedAtMillis": 1796643600573,
+  "categories": [
+    {
+      "id": "cat_quran",
+      "name": "Quran",
+      "slug": "quran",
+      "description": "The Noble Quran, Mushafs, Tajweed, and recitation guides.",
+      "iconKey": "quran",
+      "sortOrder": 0,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_tafsir",
+      "name": "Tafsir",
+      "slug": "tafsir",
+      "description": "Classical and contemporary Quranic exegesis and commentary.",
+      "iconKey": "tafsir",
+      "sortOrder": 1,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_hadith",
+      "name": "Hadith",
+      "slug": "hadith",
+      "description": "Authentic Prophetic traditions and hadith commentaries.",
+      "iconKey": "hadith",
+      "sortOrder": 2,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_aqeedah",
+      "name": "Aqeedah",
+      "slug": "aqeedah",
+      "description": "Islamic creed, theology, and foundations of faith.",
+      "iconKey": "aqeedah",
+      "sortOrder": 3,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_fiqh",
+      "name": "Fiqh",
+      "slug": "fiqh",
+      "description": "Islamic jurisprudence, worship rulings, and daily guidance.",
+      "iconKey": "fiqh",
+      "sortOrder": 4,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_seerah",
+      "name": "Seerah",
+      "slug": "seerah",
+      "description": "Biography of Prophet Muhammad (peace be upon him) and companions.",
+      "iconKey": "seerah",
+      "sortOrder": 5,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_history",
+      "name": "Islamic History",
+      "slug": "history",
+      "description": "Civilization, scholars, and historical chronicles.",
+      "iconKey": "history",
+      "sortOrder": 6,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_duas",
+      "name": "Dua & Dhikr",
+      "slug": "duas",
+      "description": "Supplications, adhkar, and spiritual remembrance.",
+      "iconKey": "dua",
+      "sortOrder": 7,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_arabic",
+      "name": "Arabic Learning",
+      "slug": "arabic",
+      "description": "Arabic grammar, vocabulary, and language primers.",
+      "iconKey": "arabic",
+      "sortOrder": 8,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_books",
+      "name": "Islamic Books",
+      "slug": "books",
+      "description": "General beneficial Islamic books and treatises.",
+      "iconKey": "books",
+      "sortOrder": 9,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_lectures",
+      "name": "Lectures",
+      "slug": "lectures",
+      "description": "Transcribed talks, khutbah notes, and recorded lessons.",
+      "iconKey": "lectures",
+      "sortOrder": 10,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_children",
+      "name": "Children & Family",
+      "slug": "children",
+      "description": "Stories, character building, and family learning guides.",
+      "iconKey": "school",
+      "sortOrder": 11,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    },
+    {
+      "id": "cat_other",
+      "name": "Other",
+      "slug": "other",
+      "description": "Additional Islamic references and study materials.",
+      "iconKey": "other",
+      "sortOrder": 12,
+      "published": true,
+      "createdAtMillis": 1796643600573,
+      "updatedAtMillis": 1796643600573
+    }
+  ]
+}
